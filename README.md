@@ -15,7 +15,8 @@ detection logic. It is the executable specification the C firmware
 | `radio.py` | Alert packet format, AES-128-CCM link, retries |
 | `test_detector.py` | Software test cases STC-01 to STC-16 |
 | `test_results.txt` | Latest test run (16/16 passed, simulated data) |
-| `docs/` | Hardware architecture and rule-engine diagrams |
+| `plot_hits.py` | Plots the simulated signal of each hit type with the detector verdict |
+| `docs/` | Hardware architecture, rule-engine and hit-signature figures |
 
 ## Run the tests
 
@@ -34,3 +35,4 @@ python -m pytest -v            # MC_N=30000 for the full Monte Carlo run
 
 ![Hardware architecture](docs/hardware-architecture.png)
 ![Rule engine](docs/rule-engine-flow.png)
+![Hit signatures](docs/hit-signatures.png)
